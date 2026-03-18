@@ -1,6 +1,7 @@
 //codigo para transformación de datos
 //inicio
-1. validar los datos en blanco del atributo nombre
-2. los valores nulos del atributo fecha de nacimiento mserá: (01/01/2025)
-3. eliminar el prefijo de los numeros telefonicos que comiencen con +511
+1. validar los datos en blanco del atributo nombre;
+2. los valores nulos del atributo fecha de nacimiento mserá: (01/01/2025);
+3. eliminar el prefijo de los numeros telefonicos que comiencen con 511;
+4. convertir a mayusculas: nombre1, nombre2. ApellidoPaterno, ApellidoMaterno;
 //fin

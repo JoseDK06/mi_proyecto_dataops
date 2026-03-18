@@ -1,0 +1,4 @@
+//codigo para lectura de datos
+//inicio
+1. leer dataset seguros.txt (ruta)
+//fin
